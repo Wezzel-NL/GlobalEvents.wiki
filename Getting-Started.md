@@ -1,114 +1,17 @@
-<html><body>
-<!--StartFragment--><html><head></head><body><h1>Getting Started</h1>
-<p>This page walks you through adding Global Events to a Unity project.</p>
-<h2>Requirements</h2>
-<p>GlobalEvents is tested with the following package versions</p>
-
-Requirement | Version
--- | --
-Unity | 6000.3 or newer 
-UniTask | 2.5.11 or newer
-
-
-<blockquote>
-<p>[!NOTE]
-Global Events depends on UniTask. Unity does <strong>not</strong> resolve dependencies of Git-based packages automatically, so UniTask must be installed <strong>before</strong> Global Events. If you install Global Events first, you'll see compile errors until UniTask is added.</p>
-</blockquote>
-<h2>Installation</h2>
-<p>You can install the packages through the <strong>Package Manager</strong> window, or by editing <strong><code>manifest.json</code></strong> directly. Both give the same result, so pick whichever you prefer.</p>
-<h3>Option A: Package Manager</h3>
-<h4>1. Install UniTask</h4>
-<ol>
-<li>
-<p>In Unity, open <strong>Window → Package Manager</strong>.</p>
-</li>
-<li>
-<p>Click the <strong>+</strong> button in the top-left corner.</p>
-</li>
-<li>
-<p>Choose <strong>Add package from git URL...</strong></p>
-</li>
-<li>
-<p>Enter the following URL and click <strong>Add</strong>:</p>
-<pre><code>https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask
-</code></pre>
-</li>
-<li>
-<p>Wait for Unity to finish importing and compiling.</p>
-</li>
-</ol>
-<blockquote>
-<p>[!TIP]
-If your project already uses UniTask, check that it's version <strong>2.5.11</strong> or newer and skip to the next step.</p>
-</blockquote>
-<h4>2. Install Global Events</h4>
-<ol>
-<li>
-<p>In the Package Manager, click <strong>+ → Add package from git URL...</strong> again.</p>
-</li>
-<li>
-<p>Enter the following URL and click <strong>Add</strong>:</p>
-<pre><code>https://github.com/Wezzel-NL/GlobalEvents.git
-</code></pre>
-</li>
-<li>
-<p>Wait for Unity to finish importing and compiling.</p>
-</li>
-</ol>
-<h3>Option B: Edit <code>manifest.json</code></h3>
-<ol>
-<li>
-<p>Close Unity (or make sure it isn't compiling).</p>
-</li>
-<li>
-<p>Open <code>Packages/manifest.json</code> in your project folder.</p>
-</li>
-<li>
-<p>Add both packages to the <code>dependencies</code> block:</p>
-<pre><code class="language-json">{
-  "dependencies": {
-    "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
-    "com.wezzelnl.globalevents": "https://github.com/Wezzel-NL/GlobalEvents.git"
-  }
-}
-</code></pre>
-<p>Keep any other entries that are already in the <code>dependencies</code> block. Just add these two lines alongside them.</p>
-</li>
-<li>
-<p>Save the file and return to Unity. The packages are downloaded and imported automatically.</p>
-</li>
-</ol>
-<h2>Verifying the installation</h2>
-<p>Once Unity has finished compiling:</p>
-<ol>
-<li>Open <strong>Window → Package Manager</strong> and select <strong>In Project</strong> from the packages dropdown.</li>
-<li>Check that both <strong>UniTask</strong> and <strong>Global Events</strong> are listed.</li>
-<li>Check the <strong>Console</strong> for compile errors. If it's clean, you're ready to go.</li>
-</ol>
-<h2>Troubleshooting</h2>
-<p><strong>Compile errors mentioning <code>Cysharp</code> or <code>UniTask</code></strong>
-UniTask isn't installed, or is older than 2.5.11. Install or update it as described in <a href="#1-install-unitask">Install UniTask</a>.</p>
-<p><strong>"Unable to add package" or Git errors in the Package Manager</strong>
-Unity needs <a href="https://git-scm.com/downloads">Git</a> installed and available on your system <code>PATH</code> to install packages from Git URLs. Install Git, restart Unity and the Unity Hub, then try again.</p>
-<h2>Next steps</h2>
-<p>You're all set up. Learn how to use the API:</p>
-<ul>
-<li><strong>[[Listening Events]]</strong> – subscribe to events, both synchronous and async.</li>
-<li><strong>[[Invoking Events]]</strong> – raise events from sync or async code.</li>
-</ul></body></html><!--EndFragment-->
-</body>
-</html># Getting Started
+# Getting Started
 
 This page walks you through adding Global Events to a Unity project.
 
 ## Requirements
 
-Before you begin, make sure your project meets these requirements:
+Global Events has been tested with the following versions:
 
-| Requirement | Version |
+| Requirement | Tested version |
 | --- | --- |
-| Unity | **6000.3** or newer |
-| [[UniTask](https://github.com/Cysharp/UniTask)](https://github.com/Cysharp/UniTask) | **2.5.11** or newer |
+| Unity | **6000.3** |
+| [UniTask](https://github.com/Cysharp/UniTask) | **2.5.11** |
+
+Other versions may work, but these are the ones Global Events is verified against. If you run into problems on a different version, try one of the tested versions first.
 
 > [!NOTE]
 > Global Events depends on UniTask. Unity does **not** resolve dependencies of Git-based packages automatically, so UniTask must be installed **before** Global Events. If you install Global Events first, you'll see compile errors until UniTask is added.
@@ -133,7 +36,7 @@ You can install the packages through the **Package Manager** window, or by editi
 5. Wait for Unity to finish importing and compiling.
 
 > [!TIP]
-> If your project already uses UniTask, check that it's version **2.5.11** or newer and skip to the next step.
+> If your project already uses UniTask, you can skip to the next step. The tested version is **2.5.11**.
 
 #### 2. Install Global Events
 
@@ -165,16 +68,6 @@ You can install the packages through the **Package Manager** window, or by editi
 
 4. Save the file and return to Unity. The packages are downloaded and imported automatically.
 
-## Locking to a specific version
-
-By default, a Git URL installs the latest commit on the default branch. To keep your project on a known version, append a tag or commit hash to the URL with `#`:
-
-```
-https://github.com/Wezzel-NL/GlobalEvents.git#1.0.0
-```
-
-This works in both the Package Manager and `manifest.json`. See the [[Changelog]] for the available versions.
-
 ## Verifying the installation
 
 Once Unity has finished compiling:
@@ -186,10 +79,10 @@ Once Unity has finished compiling:
 ## Troubleshooting
 
 **Compile errors mentioning `Cysharp` or `UniTask`**
-UniTask isn't installed, or is older than 2.5.11. Install or update it as described in [[Install UniTask](https://github.com/Wezzel-NL/GlobalEvents/wiki/Getting-Started/_edit#1-install-unitask)](#1-install-unitask).
+UniTask isn't installed, or your version isn't compatible. Install it as described in [Install UniTask](#1-install-unitask), or switch to the tested version (**2.5.11**).
 
 **"Unable to add package" or Git errors in the Package Manager**
-Unity needs [[Git](https://git-scm.com/downloads)](https://git-scm.com/downloads) installed and available on your system `PATH` to install packages from Git URLs. Install Git, restart Unity and the Unity Hub, then try again.
+Unity needs [Git](https://git-scm.com/downloads) installed and available on your system `PATH` to install packages from Git URLs. Install Git, restart Unity and the Unity Hub, then try again.
 
 ## Next steps
 
