@@ -78,11 +78,6 @@ If your project already uses UniTask, check that it's version <strong>2.5.11</st
 <p>Save the file and return to Unity. The packages are downloaded and imported automatically.</p>
 </li>
 </ol>
-<h2>Locking to a specific version</h2>
-<p>By default, a Git URL installs the latest commit on the default branch. To keep your project on a known version, append a tag or commit hash to the URL with <code>#</code>:</p>
-<pre><code>https://github.com/Wezzel-NL/GlobalEvents.git#1.0.0
-</code></pre>
-<p>This works in both the Package Manager and <code>manifest.json</code>. See the [[Changelog]] for the available versions.</p>
 <h2>Verifying the installation</h2>
 <p>Once Unity has finished compiling:</p>
 <ol>
