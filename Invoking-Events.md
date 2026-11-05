@@ -37,7 +37,7 @@ public class PauseController : MonoBehaviour
 
     public void Resume()
     {
-        GlobalEvent.Invoke(new GameResumedEvent());
+        GlobalEvent.Invoke<GameResumedEvent>(new());
     }
 }
 ```
