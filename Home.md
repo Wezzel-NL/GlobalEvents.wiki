@@ -21,12 +21,7 @@ Global Events lets you connect classes through a lightweight, event-based archit
 
 ### New to Global Events?
 
-Head over to **[[Getting Started]]** to install the package and its UniTask dependency, then define your first event.
-
-Once you're set up, these pages cover the two halves of the API:
-
-- **[[Listening Events]]** – subscribe to events, both synchronous and async.
-- **[[Invoking Events]]** – raise events from sync or async code.
+Head over to **[[Getting Started]]** to install the package and its dependencies, then define your first event.
 
 ### Upgrading or checking what's new?
 
