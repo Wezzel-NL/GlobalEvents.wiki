@@ -1,6 +1,7 @@
 ### WezzelNL Global Events
 
 <summary><b>General Pages</b></summary>
+
 - [[Home]]
 - [[Changelog]]
 
