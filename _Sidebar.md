@@ -1,10 +1,11 @@
 ### WezzelNL Global Events
 
-- 🏠 [[Home]]
-- 📝 [[Changelog]]
+<summary><b>General Pages</b></summary>
+- [[Home]]
+- [[Changelog]]
 
 <details open>
-<summary><b>📁 Docs</b></summary>
+<summary><b>Docs</b></summary>
 
 - [[Getting Started]]
 - [[Listening Events]]
