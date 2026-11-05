@@ -68,7 +68,7 @@ public struct GameResumedEvent : IGlobalEvent { }
 This lets listeners `await` work, such as loading a scene, playing an animation or waiting for a delay, before the event is considered handled.
 
 > [!WARNING]
-> Async events **always allocate**, because of the async machinery behind them. UniTask keeps the overhead low, but it's never zero. Use regular [global events](#global-events) on hot paths where every allocation counts, such as code that runs every frame.
+> Async events **may allocate**, because of the async machinery behind them. UniTask keeps the overhead low, but it's easy to create heap allocations yourself. Use regular [global events](#global-events) on hot paths where every allocation counts, such as code that runs every frame.
 
 ### Examples
 
