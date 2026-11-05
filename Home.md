@@ -1,1 +1,4 @@
-Welcome to the GlobalEvents wiki!
+Getting started
+Defining Events
+Listening Events
+Invoking Events
