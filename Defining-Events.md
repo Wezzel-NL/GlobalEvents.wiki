@@ -7,13 +7,13 @@ There are two kinds of events:
 
 ## Global events
 
-A global event:
+Every event:
 
 - **Must be a `struct`.**
-- **Must implement `IGlobalEvent`.**
-- **Can have parameters:** declare `public Type Name { get; }` properties on the struct. Listeners can read these properties when the event is raised.
-
-Because events are structs, raising and handling them doesn't allocate, which keeps the garbage collector quiet during gameplay.
+- **Must implement `IGlobalEvent` or `IAsyncGlobalEvent`.**
+- **May have parameters, although this is not a requirement**
+ 
+Because events are structs, raising and handling them doesn't allocate extra heap memory, which keeps the garbage collector quiet during gameplay.
 
 ### Example: event with parameters
 
@@ -62,12 +62,6 @@ public struct GameResumedEvent : IGlobalEvent { }
 ```
 
 ## Async global events
-
-Async global events follow **the same rules as [global events](#global-events)**: they must be a `struct`, and they can have `public Type Name { get; }` properties as parameters or no properties at all.
-
-The one difference is the interface:
-
-- **Must implement `IAsyncGlobalEvent`** instead of `IGlobalEvent`.
 
 This lets listeners `await` work, such as loading a scene, playing an animation or waiting for a delay, before the event is considered handled.
 
