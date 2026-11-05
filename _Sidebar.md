@@ -1,9 +1,12 @@
 ### WezzelNL Global Events
 
+<details open>
 <summary><b>General Pages</b></summary>
 
 - [[Home]]
 - [[Changelog]]
+
+</details>
 
 <details open>
 <summary><b>Docs</b></summary>
