@@ -12,6 +12,7 @@
 <summary><b>Docs</b></summary>
 
 - [[Getting Started]]
+- [[Defining Events]]
 - [[Listening Events]]
 - [[Invoking Events]]
 
