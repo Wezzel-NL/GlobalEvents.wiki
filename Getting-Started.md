@@ -2,11 +2,11 @@
 <!--StartFragment--><html><head></head><body><h1>Getting Started</h1>
 <p>This page walks you through adding Global Events to a Unity project.</p>
 <h2>Requirements</h2>
-<p>Before you begin, make sure your project meets these requirements:</p>
+<p>GlobalEvents is tested with the following package versions</p>
 
 Requirement | Version
 -- | --
-Unity | 6000.3 or newer
+Unity | 6000.3 or newer 
 UniTask | 2.5.11 or newer
 
 
