@@ -95,7 +95,7 @@ public class SaveButton : MonoBehaviour
 > Don't simply ignore the `UniTask` returned by `InvokeAsync`. Either `await` it or call `.Forget()`. Otherwise exceptions thrown by listeners may go unnoticed.
 
 > [!NOTE]
-> Invoking an async event always allocates. For events raised very often, such as every frame, prefer a regular [global event](#invoking-global-events).
+> When events are invoked often (for example every frame). Prefer [global events](#invoking-global-events).
 
 ## Quick reference
 
@@ -103,7 +103,6 @@ public class SaveButton : MonoBehaviour
 | --- | --- | --- |
 | From sync code | `GlobalEvent.Invoke(evt)` | `GlobalEvent.InvokeAsync(evt, ct).Forget()` |
 | From async code | `GlobalEvent.Invoke(evt)` | `await GlobalEvent.InvokeAsync(evt, ct)` |
-| Allocates | No | Yes |
 
 ## Next steps
 
