@@ -86,5 +86,6 @@ Unity needs [Git](https://git-scm.com/downloads) installed and available on your
 
 You're all set up. Learn how to use the API:
 
+- **[[Defining Events]]** – define events for your code.
 - **[[Listening Events]]** – subscribe to events, both synchronous and async.
 - **[[Invoking Events]]** – raise events from sync or async code.
