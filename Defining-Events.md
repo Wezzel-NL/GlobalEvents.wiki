@@ -5,15 +5,17 @@ There are two kinds of events:
 - **[Global events](#global-events)** – synchronous and allocation-free. Use these by default.
 - **[Async global events](#async-global-events)** – awaitable and built on UniTask, for listeners that need to do asynchronous work.
 
-## Global events
-
 Every event:
 
 - **Must be a `struct`.**
 - **Must implement `IGlobalEvent` or `IAsyncGlobalEvent`.**
 - **May have parameters, although this is not a requirement**
- 
+
 Because events are structs, raising and handling them doesn't allocate extra heap memory, which keeps the garbage collector quiet during gameplay.
+
+## Global events
+ 
+Global events are normal flavour of event. They are not async and do not allocate heap memory on invocation.
 
 ### Example: event with parameters
 
