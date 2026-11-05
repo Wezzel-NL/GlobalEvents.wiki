@@ -1,5 +1,3 @@
-# Getting Started
-
 This page walks you through adding Global Events to a Unity project.
 
 ## Requirements
