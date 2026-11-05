@@ -1,4 +1,4 @@
-### 📘 Documentation
+### WezzelNL Global Events
 
 - 🏠 [[Home]]
 - 📝 [[Changelog]]
