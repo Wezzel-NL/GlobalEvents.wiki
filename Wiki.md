@@ -1,0 +1,1 @@
+Docs moved to [https://wezzel.nl](https://wezzel.nl)
